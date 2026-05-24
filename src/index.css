@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'MontserratVar';
+  src: url('/fonts/Montserrat-Variable.woff2') format('woff2-variations'),
+       url('/fonts/Montserrat-Variable.woff2') format('woff2'); /* Fallback */
+  font-weight: 100 900;
+  font-display: swap; /* Da se tekst vidi odmah dok se font učitava */
+  font-style: normal;
+}
+
+@theme {
+  --font-sans: "MontserratVar", ui-sans-serif, system-ui;
+}
+
+/* Standardni CSS za body - bez @apply za stvari koje nisu Tailwind klase */
+body, html {
+  margin: 0;
+  padding: 0;
+  background-color: #333;
+  overflow: hidden;
+  height: 100%;
+  width: 100%;
+}
+
+/* Ako želiš koristiti Tailwind klase u CSS-u, koristi one koje stvarno postoje */
+.vaktija-container {
+  @apply bg-[#F4F7F4] shadow-2xl;
+}
